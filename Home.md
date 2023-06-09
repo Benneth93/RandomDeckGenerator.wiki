@@ -10,7 +10,7 @@ as well as some improvements to usability in terms of
 -Better visuals
 
 the site is currently hosted on Azure, trying to keep it as free as possible which is why file storage service is being used
-not the best solution but it is currently free with no cost for using a Database service
+not the best solution but it is currently free as it has a good free storage plan, so wont use up App Server disk space or need to spend on Database service storage 
 
 the site can be accessed form this URL if wanting to take a look.
 
